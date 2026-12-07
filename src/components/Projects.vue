@@ -1,42 +1,43 @@
+<script setup>
+import { projects } from "../data/profile"
+</script>
+
 <template>
-  <section class="py-20 bg-gray-50 dark:bg-gray-800" data-aos="fade-up">
-    <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-3xl font-bold mb-12 text-center dark:text-white">Projects</h2>
+  <section id="projects" class="section bg-white dark:bg-slate-900/40">
+    <div class="container-page">
+      <div class="max-w-2xl" data-aos="fade-up">
+        <p class="eyebrow">Projects</p>
+        <h2 class="section-title">Selected work</h2>
+        <p class="mt-4 text-slate-600 dark:text-slate-400">
+          Business systems I've built and maintained for companies and government clients.
+        </p>
+      </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
-
-        <!-- CARD -->
-        <div
-          class="p-6 bg-white dark:bg-gray-900 rounded-xl shadow-lg hover:shadow-2xl 
-                 hover:-translate-y-2 transition transform cursor-pointer"
+      <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <article
+          v-for="(p, i) in projects"
+          :key="p.title"
+          class="card group flex flex-col overflow-hidden transition duration-300 hover:-translate-y-1 hover:shadow-xl"
+          data-aos="fade-up"
+          :data-aos-delay="(i % 3) * 80"
         >
-          <img
-            src="https://picsum.photos/600/400"
-            alt="TUNSAI Water System project"
-            class="rounded-md mb-4 w-full h-40 object-cover"
-          />
-          <h3 class="text-xl font-semibold dark:text-white">TUNSAI Water System</h3>
-          <p class="text-gray-600 dark:text-gray-300 mt-3">
-            Laravel-based modules for products, staff, payroll, and reporting.
-          </p>
-        </div>
-
-        <!-- CARD -->
-        <div
-          class="p-6 bg-white dark:bg-gray-900 rounded-xl shadow-lg hover:shadow-2xl 
-                 hover:-translate-y-2 transition transform cursor-pointer"
-        >
-          <img
-            src="https://picsum.photos/600/401"
-            alt="Camfood System project"
-            class="rounded-md mb-4 w-full h-40 object-cover"
-          />
-          <h3 class="text-xl font-semibold dark:text-white">Camfood System</h3>
-          <p class="text-gray-600 dark:text-gray-300 mt-3">
-            Expense reports, product import/export, and improved workflow.
-          </p>
-        </div>
-
+          <div class="relative h-36 overflow-hidden bg-gradient-to-br" :class="p.accent">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(255,255,255,.35),transparent_55%)]"></div>
+            <span class="absolute bottom-4 left-5 font-display text-5xl font-extrabold text-white/25 transition duration-300 group-hover:scale-110">
+              {{ String(i + 1).padStart(2, "0") }}
+            </span>
+            <span class="absolute right-4 top-4 rounded-full bg-white/20 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur">
+              {{ p.company }}
+            </span>
+          </div>
+          <div class="flex flex-1 flex-col p-6">
+            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">{{ p.title }}</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-400">{{ p.description }}</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span v-for="t in p.tags" :key="t" class="chip">{{ t }}</span>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>

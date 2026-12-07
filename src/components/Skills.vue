@@ -1,38 +1,33 @@
+<script setup>
+import { skills } from "../data/profile"
+</script>
+
 <template>
-  <section class="py-20 bg-white dark:bg-gray-900" data-aos="fade-left">
-    <div class="max-w-5xl mx-auto px-6">
-      <h2 class="text-3xl font-bold mb-8 dark:text-white">Skills</h2>
+  <section id="skills" class="section">
+    <div class="container-page">
+      <div class="mx-auto max-w-2xl text-center" data-aos="fade-up">
+        <p class="eyebrow">Skills</p>
+        <h2 class="section-title">My toolkit</h2>
+        <p class="mt-4 text-slate-600 dark:text-slate-400">The technologies and habits I use to ship reliable software.</p>
+      </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
-
-        <div>
-          <h3 class="font-semibold text-xl dark:text-white">Technical Skills</h3>
-          <p class="text-gray-600 dark:text-gray-300 mt-2">
-            PHP, Laravel, CodeIgniter, Vue 2/3, React.js, JavaScript, C/C++,
-            JSON, AJAX, jQuery, OOP, MVC
-          </p>
+      <div class="mt-14 grid gap-6 sm:grid-cols-2">
+        <div
+          v-for="(group, i) in skills"
+          :key="group.title"
+          class="card p-6 sm:p-7"
+          data-aos="fade-up"
+          :data-aos-delay="i * 80"
+        >
+          <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">{{ group.title }}</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span
+              v-for="s in group.items"
+              :key="s"
+              class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-sm font-medium text-slate-700 transition hover:border-brand-500/50 hover:text-brand-600 dark:border-slate-700 dark:bg-slate-800/50 dark:text-slate-200 dark:hover:text-brand-400"
+            >{{ s }}</span>
+          </div>
         </div>
-
-        <div>
-          <h3 class="font-semibold text-xl dark:text-white">Database</h3>
-          <p class="text-gray-600 dark:text-gray-300 mt-2">MySQL</p>
-        </div>
-
-        <div>
-          <h3 class="font-semibold text-xl dark:text-white">Soft Skills</h3>
-          <p class="text-gray-600 dark:text-gray-300 mt-2">
-            Teamwork, Communication, Problem-solving,
-            Adaptability, Willingness to Learn
-          </p>
-        </div>
-
-        <div>
-          <h3 class="font-semibold text-xl dark:text-white">Languages</h3>
-          <p class="text-gray-600 dark:text-gray-300 mt-2">
-            Khmer (Excellent), English (Good)
-          </p>
-        </div>
-
       </div>
     </div>
   </section>
