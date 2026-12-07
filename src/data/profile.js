@@ -7,6 +7,7 @@ export const profile = {
   email: "empanha4444@gmail.com",
   phones: ["+855 99 33 48 07", "+855 96 24 22 134"],
   cv: "/empanha.pdf",
+  currentCompany: "Ministry of Labour and Vocational Training",
   careerStart: "2022-12-05", // first web developer role, used for "years of experience"
   summary:
     "I build modern, scalable and secure web applications with Laravel, Vue.js and React — from REST APIs and ERP back-ends to polished admin dashboards.",
@@ -40,8 +41,7 @@ export const experience = [
   {
     company: "KG Software Technology Co., Ltd",
     role: "Web Developer",
-    period: "Dec 2023 – Present",
-    current: true,
+    period: "Dec 2023 – Feb 2026",
     points: [
       "Handle client websites from requirements to deployment.",
       "Build front-ends with React, Vue 2 and Vue 3 on Laravel back-ends.",

@@ -92,7 +92,7 @@ const stats = computed(() => [
           </span>
           <div class="text-left">
             <p class="text-xs text-slate-500 dark:text-slate-400">Currently at</p>
-            <p class="text-sm font-semibold text-slate-900 dark:text-white">MoLVT · KG Software</p>
+            <p class="max-w-[13rem] text-sm font-semibold leading-snug text-slate-900 dark:text-white">{{ profile.currentCompany }}</p>
           </div>
         </div>
         <div class="card absolute -top-4 -right-3 flex items-center gap-2 px-3 py-2 sm:-right-6">
