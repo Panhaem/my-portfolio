@@ -32,11 +32,11 @@ export const experience = [
     current: true,
     points: [
       "Develop and maintain the ministry's HRM systems.",
-      "Build back-end features with Laravel and CodeIgniter.",
+      "Build the HRMS back-end and admin panel with Laravel and Filament.",
       "Design and integrate RESTful APIs between internal services.",
       "Collaborate through Git and handle system deployment.",
     ],
-    tags: ["Laravel", "CodeIgniter", "REST API", "MySQL", "Git"],
+    tags: ["Laravel", "Filament", "REST API", "MySQL", "Git"],
   },
   {
     company: "KG Software Technology Co., Ltd",
@@ -147,7 +147,7 @@ export const projects = [
     title: "HRM System",
     description:
       "Human resource management system for a government ministry — feature development, API integration and deployment.",
-    tags: ["Laravel", "CodeIgniter", "REST API"],
+    tags: ["Laravel", "Filament", "REST API"],
     company: "MoLVT",
     accent: "from-blue-600 to-indigo-500",
   },
