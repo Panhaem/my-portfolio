@@ -44,18 +44,6 @@ import Icon from "./Icon.vue"
               </li>
             </ul>
 
-            <div
-              v-if="job.image"
-              class="mt-5 overflow-hidden rounded-xl border border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-slate-800/40"
-            >
-              <img
-                :src="job.image"
-                :alt="job.imageAlt || job.company"
-                loading="lazy"
-                class="h-auto max-h-[28rem] w-full object-cover object-top transition duration-500 group-hover:scale-[1.02]"
-              />
-            </div>
-
             <div v-if="job.achievements" class="mt-5 rounded-xl bg-brand-50/70 p-4 dark:bg-brand-500/5">
               <p class="mb-2 flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-brand-700 dark:text-brand-400">
                 <Icon name="star" :size="14" /> Key achievements

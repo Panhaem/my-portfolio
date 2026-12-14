@@ -30,8 +30,6 @@ export const experience = [
     role: "Web Developer",
     period: "Mar 2026 – Present",
     current: true,
-    image: "/mlvt.png",
-    imageAlt: "MoLVT HRMS login screen",
     points: [
       "Develop and maintain the ministry's HRM systems.",
       "Build the HRMS back-end and admin panel with Laravel and Filament.",
@@ -59,8 +57,6 @@ export const experience = [
     company: "Technology Solution Development (TSD) Co., Ltd",
     role: "Web Developer",
     period: "Dec 2022 – Dec 2023",
-    image: "/camfood.png",
-    imageAlt: "Camfood management and reporting system dashboard",
     points: [
       "Maintained and extended POS and ERP systems.",
       "Developed back-ends using Laravel and CodeIgniter.",
@@ -130,6 +126,7 @@ export const projects = [
     tags: ["CodeIgniter", "MySQL", "jQuery"],
     company: "TSD",
     accent: "from-amber-500 to-orange-400",
+    image: "/camfood.png",
   },
   {
     title: "Admin Management System",
@@ -154,6 +151,7 @@ export const projects = [
     tags: ["Laravel", "Filament", "REST API"],
     company: "MoLVT",
     accent: "from-blue-600 to-indigo-500",
+    image: "/mlvt.png",
   },
 ]
 
